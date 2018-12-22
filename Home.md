@@ -1,0 +1,1 @@
+RLS adaptive filters are normally used for the deterministic signal, where it aims to find the "coefficients" which will reduce the linear least square value of the cost function.
